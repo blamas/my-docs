@@ -8,7 +8,7 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["check-jsonschema==0.39.0"]
+dev = ["check-jsonschema==0.40.0"]
 
 [tool.uv]
 package = false
