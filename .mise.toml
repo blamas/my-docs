@@ -8,7 +8,7 @@
 "aqua:rhysd/actionlint" = "1.7.12"
 "aqua:zizmorcore/zizmor" = "1.33.1"
 node = "26.15.0"
-"npm:oxfmt" = "0.81.0"
+"npm:oxfmt" = "0.82.0"
 
 [hooks]
 postinstall = "lefthook install"
